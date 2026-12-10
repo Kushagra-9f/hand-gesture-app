@@ -4,4 +4,5 @@ import cv2
 
 st.button("open cam")
 if true:
-ret, frame = cap.read()
+  ret, frame = cap.read()
+
