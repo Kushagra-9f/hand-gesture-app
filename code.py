@@ -3,5 +3,5 @@ import streamlit as st
 import cv2
 
 st.button("open cam")
-if true
+if true:
 ret, frame = cap.read()
